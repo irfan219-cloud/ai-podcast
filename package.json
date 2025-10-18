@@ -1,0 +1,20 @@
+{
+  "name": "paerpodcast",
+  "version": "1.0.0",
+  "description": "AI-powered platform to convert research papers into multilingual podcasts, videos, and quizzes",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd backend && node server.js",
+    "client:dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "node backend/server.js",
+    "setup": "npm install && cd frontend && npm install && cd ../backend && npm install && cd .."
+  },
+  "keywords": ["podcast", "ai", "research", "multilingual", "education"],
+  "author": "PaerPodcast Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

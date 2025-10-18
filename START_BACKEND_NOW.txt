@@ -1,0 +1,55 @@
+═══════════════════════════════════════════════════════
+  ⚠️  BACKEND IS NOT RUNNING
+═══════════════════════════════════════════════════════
+
+This is why upload/generation is failing!
+
+───────────────────────────────────────────────────────
+  ✅ FIX IT NOW (3 STEPS):
+───────────────────────────────────────────────────────
+
+STEP 1: Open a terminal/command prompt
+
+STEP 2: Run these commands:
+  cd backend
+  node server.js
+
+STEP 3: Wait for this message:
+  🚀 PaerPodcast server running on port 5000
+
+KEEP THE TERMINAL OPEN!
+
+───────────────────────────────────────────────────────
+  🪟 WINDOWS SHORTCUT:
+───────────────────────────────────────────────────────
+
+Double-click: 1-start-backend.bat
+
+Wait for "server running on port 5000"
+
+KEEP THE WINDOW OPEN!
+
+───────────────────────────────────────────────────────
+  ✅ VERIFY IT'S WORKING:
+───────────────────────────────────────────────────────
+
+Run: node test-backend.js
+
+Should show: "✅ All backend tests passed!"
+
+───────────────────────────────────────────────────────
+  🎯 THEN TRY UPLOAD AGAIN
+───────────────────────────────────────────────────────
+
+1. Go to http://localhost:3000
+2. Click "Create Your First Podcast"
+3. Upload PDF
+4. Fill form
+5. Click "Generate Content"
+6. Watch backend terminal for logs!
+
+═══════════════════════════════════════════════════════
+
+IMPORTANT: The backend MUST be running for anything to work!
+
+═══════════════════════════════════════════════════════

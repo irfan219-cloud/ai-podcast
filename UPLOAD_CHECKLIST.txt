@@ -1,0 +1,58 @@
+═══════════════════════════════════════════════════════
+  ⚠️  UPLOAD NOT WORKING - CHECKLIST
+═══════════════════════════════════════════════════════
+
+Before trying to upload, check these:
+
+□ Backend is running
+  → Open terminal: cd backend && node server.js
+  → Wait for: "🚀 PaerPodcast server running on port 5000"
+  → Keep terminal open!
+
+□ Frontend is running
+  → Open another terminal: cd frontend && npm run dev
+  → Wait for: "➜  Local:   http://localhost:3000/"
+  → Keep terminal open!
+
+□ Backend health check works
+  → Test: curl http://localhost:5000/health
+  → Should return: {"status":"healthy",...}
+
+□ Upload endpoint works
+  → Test: curl http://localhost:5000/api/upload/test
+  → Should return: {"success":true,...}
+
+□ Browser is at http://localhost:3000
+  → Homepage should load
+  → No "connection refused" error
+
+□ Required directories exist
+  → backend/data
+  → backend/uploads
+  → backend/storage
+  → backend/logs
+
+───────────────────────────────────────────────────────
+
+🎯 QUICK START:
+
+Terminal 1:
+  cd backend
+  node server.js
+
+Terminal 2:
+  cd frontend
+  npm run dev
+
+Browser:
+  http://localhost:3000
+
+───────────────────────────────────────────────────────
+
+🔍 IF UPLOAD STILL FAILS:
+
+1. Check backend terminal for errors
+2. Check browser console (F12) for errors
+3. Read: UPLOAD_NOT_WORKING_FIX.md
+
+═══════════════════════════════════════════════════════

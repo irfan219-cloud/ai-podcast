@@ -1,0 +1,100 @@
+═══════════════════════════════════════════════════════
+  🎯 SETUP GOOGLE CLOUD TEXT-TO-SPEECH
+═══════════════════════════════════════════════════════
+
+Follow these steps to get professional audio in all languages:
+
+───────────────────────────────────────────────────────
+STEP 1: GET API KEY (5 minutes)
+───────────────────────────────────────────────────────
+
+1. Go to: https://console.cloud.google.com/
+
+2. Sign in with Google account
+
+3. You get $300 FREE CREDITS! (No charges for 90 days)
+
+4. Create new project: "PaerPodcast"
+
+5. Enable API:
+   - Search: "Cloud Text-to-Speech API"
+   - Click "Enable"
+
+6. Create API Key:
+   - Go to: APIs & Services → Credentials
+   - Click "Create Credentials" → "API Key"
+   - COPY THE KEY (looks like: AIzaSyC...)
+
+───────────────────────────────────────────────────────
+STEP 2: ADD TO PROJECT (1 minute)
+───────────────────────────────────────────────────────
+
+1. Open file: .env (in your project root)
+
+2. Find this line:
+   GOOGLE_CLOUD_TTS_API_KEY=your_google_cloud_api_key_here
+
+3. Replace with YOUR key:
+   GOOGLE_CLOUD_TTS_API_KEY=AIzaSyC_your_actual_key_here
+
+4. Save the file
+
+───────────────────────────────────────────────────────
+STEP 3: RESTART BACKEND (30 seconds)
+───────────────────────────────────────────────────────
+
+1. Stop backend (Ctrl+C in backend terminal)
+
+2. Start again:
+   cd backend
+   node server.js
+
+3. You should see: "🚀 PaerPodcast server running on port 5000"
+
+───────────────────────────────────────────────────────
+STEP 4: TEST IT! (1 minute)
+───────────────────────────────────────────────────────
+
+1. Go to: http://localhost:3000
+
+2. View a project
+
+3. Select language (Hindi, Tamil, etc.)
+
+4. Select voice gender (Male/Female)
+
+5. Click Play
+
+6. LISTEN! Should be high-quality audio in chosen language!
+
+───────────────────────────────────────────────────────
+WHAT YOU GET:
+───────────────────────────────────────────────────────
+
+✅ High-quality voices in ALL Indian languages
+✅ Male AND Female voice options
+✅ Natural, professional speech
+✅ Consistent quality on all devices
+✅ Fast audio generation
+✅ Cached for performance
+
+───────────────────────────────────────────────────────
+COST:
+───────────────────────────────────────────────────────
+
+FREE: $300 credits (lasts months!)
+After: ~$4 per 1 million characters
+Your demo: Probably $0.01-0.10 total
+
+VERY AFFORDABLE!
+
+───────────────────────────────────────────────────────
+NEED HELP?
+───────────────────────────────────────────────────────
+
+See: GOOGLE_CLOUD_TTS_SETUP.md for detailed guide
+
+═══════════════════════════════════════════════════════
+
+Once you have your API key, add it to .env and restart!
+

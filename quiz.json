@@ -1,0 +1,45 @@
+{
+  "quizTitle": "MelodiaNet: AI Music with Emotion - Quiz",
+  "questions": [
+    {
+      "question": "What is the primary goal of the MelodiaNet framework?",
+      "options": [
+        "To create music that is technically correct but emotionally flat.",
+        "To generate high-fidelity, emotionally expressive musical compositions.",
+        "To replicate existing human-composed music with perfect accuracy.",
+        "To analyze the emotional content of existing music."
+      ],
+      "answer": "To generate high-fidelity, emotionally expressive musical compositions."
+    },
+    {
+      "question": "What are the two main components of MelodiaNet's architecture?",
+      "options": [
+        "A Convolutional Neural Network (CNN) and a Generative Adversarial Network (GAN).",
+        "A Structural Generator (RNN) and an Emotional Stylizer (Transformer).",
+        "A MusicVAE and a WaveNet model.",
+        "A simple LSTM and a basic Transformer model."
+      ],
+      "answer": "A Structural Generator (RNN) and an Emotional Stylizer (Transformer)."
+    },
+    {
+      "question": "What was the key finding from the qualitative analysis (human listening study)?",
+      "options": [
+        "MelodiaNet's music was rated as 15% more realistic than baseline models.",
+        "Listeners found the music to be technically proficient but lacking in creativity.",
+        "MelodiaNet's music was rated as 40% more 'emotionally accurate' and 25% more 'realistic'.",
+        "The model was unable to generate music that matched the emotional prompts."
+      ],
+      "answer": "MelodiaNet's music was rated as 40% more 'emotionally accurate' and 25% more 'realistic'."
+    },
+    {
+      "question": "What is a current limitation of the MelodiaNet model mentioned in the paper?",
+      "options": [
+        "It can only generate music in a single genre.",
+        "It is too slow to be used in real-time applications.",
+        "It relies on symbolic MIDI generation instead of direct audio synthesis.",
+        "It cannot accept textual prompts for emotional styling."
+      ],
+      "answer": "It relies on symbolic MIDI generation instead of direct audio synthesis."
+    }
+  ]
+}

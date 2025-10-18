@@ -1,0 +1,104 @@
+═══════════════════════════════════════════════════════
+  ⚠️  CONNECTION REFUSED - SERVERS NOT RUNNING
+═══════════════════════════════════════════════════════
+
+You're seeing "localhost refused to connect" because
+the backend and frontend servers aren't running yet.
+
+───────────────────────────────────────────────────────
+  ✅ SOLUTION: Start Both Servers
+───────────────────────────────────────────────────────
+
+🪟 EASIEST WAY (WINDOWS):
+
+   1. Double-click: 1-start-backend.bat
+      → Wait for "server running on port 5000"
+      → KEEP THIS WINDOW OPEN!
+
+   2. Double-click: 2-start-frontend.bat
+      → Wait for "Local: http://localhost:3000"
+      → KEEP THIS WINDOW OPEN!
+
+   3. Open browser: http://localhost:3000
+
+───────────────────────────────────────────────────────
+
+💻 MANUAL WAY (ANY OS):
+
+   TERMINAL 1 - Backend:
+   ─────────────────────
+   cd backend
+   node server.js
+
+   Wait for: "🚀 PaerPodcast server running on port 5000"
+   KEEP THIS TERMINAL OPEN!
+
+
+   TERMINAL 2 - Frontend:
+   ──────────────────────
+   (Open a NEW terminal - don't close the first one!)
+
+   cd frontend
+   npm run dev
+
+   Wait for: "➜  Local:   http://localhost:3000/"
+   KEEP THIS TERMINAL OPEN!
+
+
+   BROWSER:
+   ────────
+   Open: http://localhost:3000
+
+───────────────────────────────────────────────────────
+
+⚠️  IMPORTANT:
+
+   • You need BOTH servers running at the same time
+   • Don't close the terminal windows
+   • Keep them open while using the app
+   • Backend = port 5000
+   • Frontend = port 3000
+
+───────────────────────────────────────────────────────
+
+✅ SUCCESS INDICATORS:
+
+   Backend Terminal Shows:
+   ✅ Storage initialized
+   ✅ AI services initialized
+   🚀 PaerPodcast server running on port 5000
+
+   Frontend Terminal Shows:
+   ➜  Local:   http://localhost:3000/
+
+   Browser Shows:
+   PaerPodcast homepage (purple/pink design)
+
+───────────────────────────────────────────────────────
+
+🔍 VERIFY IT'S WORKING:
+
+   Open a third terminal and test:
+
+   curl http://localhost:5000/health
+
+   Should return: {"status":"healthy",...}
+
+───────────────────────────────────────────────────────
+
+📚 MORE HELP:
+
+   • FIX_CONNECTION_REFUSED.md - Detailed fix guide
+   • RUN_PROJECT.md - Complete instructions
+   • HOW_TO_RUN.txt - Quick reference
+
+───────────────────────────────────────────────────────
+
+🎯 QUICK RECAP:
+
+   1. Start backend (cd backend && node server.js)
+   2. Start frontend (cd frontend && npm run dev)
+   3. Open http://localhost:3000
+   4. Keep both terminals open!
+
+═══════════════════════════════════════════════════════

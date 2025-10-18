@@ -1,0 +1,88 @@
+═══════════════════════════════════════════════════════
+  🎧 PAERPODCAST - HOW TO RUN
+═══════════════════════════════════════════════════════
+
+🚀 EASIEST WAY (WINDOWS):
+
+   Double-click: START_PROJECT.bat
+
+   This will automatically open 2 windows and start everything!
+
+───────────────────────────────────────────────────────
+
+📝 MANUAL WAY (2 TERMINALS):
+
+   Terminal 1 - Backend:
+   ─────────────────────
+   cd backend
+   node server.js
+
+   Wait for: "🚀 PaerPodcast server running on port 5000"
+
+
+   Terminal 2 - Frontend:
+   ──────────────────────
+   cd frontend
+   npm run dev
+
+   Wait for: "➜  Local:   http://localhost:3000/"
+
+───────────────────────────────────────────────────────
+
+🌐 OPEN IN BROWSER:
+
+   http://localhost:3000
+
+───────────────────────────────────────────────────────
+
+✅ VERIFY IT'S WORKING:
+
+   Backend health:
+   curl http://localhost:5000/health
+
+   Upload route:
+   curl http://localhost:5000/api/upload/test
+
+───────────────────────────────────────────────────────
+
+🧪 TEST UPLOAD:
+
+   1. Go to http://localhost:3000
+   2. Click "Create Your First Podcast"
+   3. Upload a PDF file
+   4. Fill in the form
+   5. Click "Generate Content"
+   6. Watch the backend terminal for logs!
+
+───────────────────────────────────────────────────────
+
+🔍 DEBUGGING:
+
+   If upload doesn't work:
+   - Check backend terminal for errors
+   - Check browser console (F12)
+   - Read: UPLOAD_NOT_GENERATING.md
+
+───────────────────────────────────────────────────────
+
+📚 DOCUMENTATION:
+
+   README_START.md          - Quick start guide
+   RUN_PROJECT.md           - Detailed instructions
+   UPLOAD_NOT_GENERATING.md - Upload troubleshooting
+   DEBUG_UPLOAD.md          - Detailed debugging
+   TROUBLESHOOTING.md       - General issues
+
+───────────────────────────────────────────────────────
+
+🛑 TO STOP:
+
+   Press Ctrl+C in both terminal windows
+
+───────────────────────────────────────────────────────
+
+✨ YOU'RE READY!
+
+   Just follow the steps above and start creating!
+
+═══════════════════════════════════════════════════════
